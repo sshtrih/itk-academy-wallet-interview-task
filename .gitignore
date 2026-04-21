@@ -1,0 +1,38 @@
+# Python cache/artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tooling/cache
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Build/packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Local environment/files
+.env
+.env.*
+!.env.example
+test_wallet.db
+*.sqlite3
+
+# IDE/system
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
